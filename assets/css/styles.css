@@ -1,0 +1,5 @@
+body { background: #f6f8fb; min-height: 100vh; }
+.hero { background: linear-gradient(120deg, #124c83, #2478b4); }
+.book-card { border: 0; transition: transform .15s ease, box-shadow .15s ease; }
+.book-card:hover { transform: translateY(-2px); }
+footer { background: #fff; }
